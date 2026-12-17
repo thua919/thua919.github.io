@@ -243,7 +243,7 @@ HKUST, Guangzhou<br>
 China
 </p>
 
-<p align="right">Last update: 23 July 2026</p>
+<p align="right">Last update: 17 December 2026</p>
 
 <script type="text/javascript">
   function setOpacity(elmId, targetOpacity, stepSize, stepTimeMs) {
