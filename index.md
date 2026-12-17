@@ -38,6 +38,8 @@ I completed my B.Sc. degree with the highest thesis score at
 
 <h1>News</h1>
 <p>
+  [2026-11-30] <strong>2</strong> papers were accepted to AAAI 2027: <a target="_blank" href="https://arxiv.org/abs/2612.03099">Wander-VAG</a> and <a target="_blank" href="https://arxiv.org/abs/2612.07132">Topo-RA</a>. 🎉
+  <br>
   [2026-07-20] <strong>1</strong> paper was accepted to SIGGRAPH Asia 2026. 🎉
   <br>
   [2026-07-08] I joined the <a target="_blank" href="https://xiuyuliang.cn/">ENDLESS Lab</a> at Westlake University as a visiting student, supervised by Prof. Yuliang Xiu (修宇亮). ✨
