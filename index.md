@@ -40,6 +40,8 @@ I completed my B.Sc. degree with the highest thesis score at
 <p>
   [2026-12-16] <strong>3</strong> papers were accepted to ICLR 2027. 🎉
   <br>
+  [2026-12-06] I completed the 奇绩创坛 F26 Future Stars Program.
+  <br>
   [2026-11-30] <strong>2</strong> papers were accepted to AAAI 2027. 🎉
   <br>
   [2026-07-20] <strong>1</strong> paper was accepted to SIGGRAPH Asia 2026. 🎉
@@ -212,7 +214,7 @@ Note that some teasers are GIFs, please hover the mouse over to view the animati
 
 <h1>Academic Service</h1>
 <p>
-<strong>Conference Reviewer</strong>: IROS 2024, ICCV 2025, NeurIPS 2025; CVPR 2026; ECCV 2026; BMVC 2026; NeurIPS 2026; AAAI 2027 PC member
+<strong>Conference Reviewer</strong>: IROS 2024, ICCV 2025, NeurIPS 2025; CVPR 2026; ECCV 2026; BMVC 2026; NeurIPS 2026; ICLR 2027; CVPR 2027; AAAI 2027 PC member
 <br>
 <strong>Journal Reviewer</strong>: TCSVT
 </p>
@@ -245,7 +247,7 @@ HKUST, Guangzhou<br>
 China
 </p>
 
-<p align="right">Last update: 17 December 2026</p>
+<p align="right">Last update: 21 December 2026</p>
 
 <script type="text/javascript">
   function setOpacity(elmId, targetOpacity, stepSize, stepTimeMs) {
