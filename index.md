@@ -40,7 +40,7 @@ I completed my B.Sc. degree with the highest thesis score at
 <p>
   [2026-12-16] <strong>3</strong> papers were accepted to ICLR 2027. 🎉
   <br>
-  [2026-12-06] I completed the 奇绩创坛 F26 Future Stars Program.
+  [2026-12-06] I completed the 奇绩创坛 F26 Future Stars Program @demo day.
   <br>
   [2026-11-30] <strong>2</strong> papers were accepted to AAAI 2027. 🎉
   <br>
